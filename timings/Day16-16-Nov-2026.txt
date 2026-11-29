@@ -1,0 +1,4 @@
+ 4 Hours reviewing Kubernetes and Docker
+ 2 hours practice
+ 30 mins coding
+
